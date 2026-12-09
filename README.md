@@ -35,15 +35,15 @@ This repository serves as the **public distribution and binary release hub** for
 
 | Version | Build | Release Date | Status |
 | :--- | :--- | :--- | :--- |
-| **v1.1.1+5** | 5 | November 20, 2026 | **Stable (Production)** |
+| **v2.0.0+6** | 6 | December 9, 2026 | **Stable (Production)** |
 
 ### Direct Download Links
 
 | Platform | Format | File Name | Size | Direct Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows** | Setup Wizard | `GDGCLab-Setup.exe` | ~18.2 MB | [⬇️ Download Installer](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-Setup.exe) |
-| **Windows (Update)** | Zip Archive | `GDGCLab-update-win64.zip` | ~20.2 MB | [⬇️ Download Update Zip](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-update-win64.zip) |
-| **Android** | Universal APK | `GDGCLab-android.apk` | ~69.1 MB | [⬇️ Download APK](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-android.apk) |
+| **Windows** | Setup Wizard | `GDGCLab-Setup.exe` | ~18.4 MB | [⬇️ Download Installer](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-Setup.exe) |
+| **Windows (Update)** | Zip Archive | `GDGCLab-update-win64.zip` | ~20.4 MB | [⬇️ Download Update Zip](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-update-win64.zip) |
+| **Android** | Universal APK | `GDGCLab-android.apk` | ~70.6 MB | [⬇️ Download APK](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-android.apk) |
 | **Web** | Web Application | Cloudflare Pages | Live | [🌐 Open in Browser](https://gdgc-lab.pages.dev) |
 
 ---
@@ -107,10 +107,10 @@ sha256sum GDGCLab-Setup.exe
 sha256sum GDGCLab-android.apk
 ```
 
-**Official Checksums for v1.1.1+5:**
-- `GDGCLab-Setup.exe`: `d1b7d8520f1cb30e9bd3a980800bcb80c019e94585114bffd613e606fc421a57`
-- `GDGCLab-update-win64.zip`: `2751566e6c1c7aaf87cc6b23f7082399ada53cdf207046983be14ca20a0cbb96`
-- `GDGCLab-android.apk`: `0819848854e65f2cbd4af3b7241af46fea85436496ae08c756cf987d75b35678`
+**Official Checksums for v2.0.0+6:**
+- `GDGCLab-Setup.exe`: `692980e8ba62ca228431c14f35437ccc0ece0cac84551d6914b8777b466cf195`
+- `GDGCLab-update-win64.zip`: `6f4ded804890ae1baa45729f9745a05b37cedf9687e07d67ec33891fcf35ed20`
+- `GDGCLab-android.apk`: `95809133efe439e4e4f63aaed5981e5164701bf10b21239e6b671aa127a2005a`
 
 The same values are published in [`latest.json`](https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/latest.json).
 

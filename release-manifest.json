@@ -1,0 +1,72 @@
+{
+  "version": "2.1.0+7",
+  "buildNumber": 7,
+  "tag": "v2.1.0+7",
+  "name": "GDGC FST Lab 2.1.0 (build 7)",
+  "publishedAt": "2026-12-15T07:16:52Z",
+  "notes": "GDGC FST Lab 2.1.0 (build 7)\n\nWindows: download and run **GDGCLab-Setup.exe**. It installs the app and creates a desktop shortcut.\nAndroid: download **GDGCLab-android.apk**.\n`GDGCLab-update-win64.zip` is downloaded automatically by the Windows launcher; do not download it manually.",
+  "htmlUrl": "https://github.com/amenallah53/gdgc-lab-releases/releases/tag/v2.1.0%2B7",
+  "releasesUrl": "https://github.com/amenallah53/gdgc-lab-releases/releases",
+  "repo": "amenallah53/gdgc-lab-releases",
+  "platforms": {
+    "windows": {
+      "name": "Windows",
+      "available": true,
+      "version": "2.1.0+7",
+      "format": "Setup Installer (.exe)",
+      "filename": "GDGCLab-Setup.exe",
+      "sizeBytes": 19340500,
+      "sizeFormatted": "18.4 MB",
+      "downloadUrl": "https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-Setup.exe",
+      "requirements": "Windows 10 / 11 64-bit (x64)",
+      "sha256": "a1de38af16da39ba901d4e54348b6cfb9c7a4e75b72a2fb0170a4f29d55df5e3",
+      "secondary": {
+        "label": "Update Zip Package (.zip)",
+        "filename": "GDGCLab-update-win64.zip",
+        "downloadUrl": "https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-update-win64.zip",
+        "sizeBytes": 21487992,
+        "sizeFormatted": "20.5 MB",
+        "sha256": "49f943de9b84945c7e8c52ec533d3867b07cf99f25b6069211dc08e2dec5eb06"
+      }
+    },
+    "android": {
+      "name": "Android",
+      "available": true,
+      "version": "2.1.0+7",
+      "format": "Universal APK (.apk)",
+      "filename": "GDGCLab-android.apk",
+      "sizeBytes": 74713683,
+      "sizeFormatted": "71.3 MB",
+      "downloadUrl": "https://github.com/amenallah53/gdgc-lab-releases/releases/latest/download/GDGCLab-android.apk",
+      "requirements": "Android 8.0+ (Oreo, API 26+)",
+      "sha256": "0f8ae91b1ac8a41d06f489b003ad5a5d08e50c179f787150d451a4412018084a",
+      "secondary": {
+        "label": "Shorebird OTA",
+        "notes": "Supports seamless background patches without full reinstall"
+      }
+    },
+    "web": {
+      "name": "Web App",
+      "available": true,
+      "version": "Live Cloudflare Pages",
+      "format": "PWA / Web App",
+      "url": "https://gdgc-lab.pages.dev",
+      "requirements": "Modern browser (Chrome, Edge, Firefox, Safari)",
+      "notes": "Zero installation needed; accessible from any device"
+    },
+    "macos": {
+      "name": "macOS",
+      "available": false,
+      "format": "Universal DMG",
+      "status": "In Development",
+      "notes": "macOS builds are in preparation. Star the GitHub repo to get notified."
+    },
+    "linux": {
+      "name": "Linux",
+      "available": false,
+      "format": "AppImage / Tarball",
+      "status": "In Development",
+      "notes": "Linux builds will be packaged with future releases."
+    }
+  }
+}
